@@ -1,100 +1,84 @@
-<img align="left" alt="" width="30px" style="padding-right:10px;" src="" />
-<img align="left" alt="automation icon" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/SamiFAHIM/SamiFAHIM/6cca56cf9f19c2ae45c67d20dd39c21cf0ca2f96/icons/automation-svgrepo-com.svg" />
-<img align="left" alt="protoboard icon" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/SamiFAHIM/SamiFAHIM/6cca56cf9f19c2ae45c67d20dd39c21cf0ca2f96/icons/protoboard-svgrepo-com.svg" />
-<img align="left" alt="robot icon" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/SamiFAHIM/SamiFAHIM/6cca56cf9f19c2ae45c67d20dd39c21cf0ca2f96/icons/robot-svgrepo-com.svg" />
-<img align="left" alt="Coding Icon" width="30px" style="padding-right:10px;" src="https://raw.githubusercontent.com/SamiFAHIM/SamiFAHIM/f5eea121886ae936a976240579105e0b31a129a7/icons/coding-svgrepo-com.svg" />
-<br>
-<br>
+# Sami Fahim
 
-### Sami FAHIM 🙋🏼‍♂️
+**`AI agents | Computer vision | Machine learning`**
 
-<br>
+I'm an AI & Computer Vision Engineer at [Ecobloom](https://www.ecobloom.se/about-us) in Sweden. I build AI agents for greenhouse growers, and I lead the work on Eva, the company's AI agronomist. Before that I built robots for the [Eurobot](https://www.eurobot.org/) contest and studied engineering at INSA Lyon.
 
-[My curriculum vitae](https://drive.google.com/file/d/172DzYXdLTB2Igoz-plZpV3Y5EyudRwoe/view?usp=drive_link)
+[CV](https://drive.google.com/file/d/172DzYXdLTB2Igoz-plZpV3Y5EyudRwoe/view?usp=drive_link) · [LinkedIn](https://www.linkedin.com/in/samifahim) · [Email](mailto:samifahim352@gmail.com) · +33 7 51 93 99 13
 
-**`Computer Vision & Machine Learning Engineer | Embedded Systems | Robotics`**
+## Eva, an AI agronomist for greenhouse growers
 
-I'm Sami Fahim, a Computer Vision and Machine Learning Engineer currently working on real-world applications of AI and image processing for precision agriculture in a Swedish fast-growing company : Ecobloom Technologies AB . With a solid foundation in machine learning, embedded systems, automation, and robotics, I bring a hands-on and interdisciplinary approach to problem-solving. I've gained valuable experience in each of these areas through diverse and hands-on experiences, fueling my drive to innovate and thrive.
+<a href="https://www.linkedin.com/posts/hamzaqadoumi_everyones-talking-about-ai-agents-agents-ugcPost-7469317812302348288-sjJT/"><img align="right" width="270" src="pictures/eva_answers_a_grower.gif" alt="A grower asks Eva why plant health is dropping in Bay 6. Eva finds heat stress and gives two actions."></a>
 
-Leadership is a core part of who I am—whether it's guiding a team of 20 members representing my university in the [European Robotic Contest](https://www.eurobot.org/) or spearheading projects that push boundaries. I'm always looking for ways to inspire those around me and make a meaningful impact. I believe that a diverse range of interests is the key to sparking creativity and driving innovation, and I'm excited to connect with like-minded individuals who share that vision.
+A grower asks why plant health is dropping in one bay. Eva reads the data of that farm, finds heat stress every afternoon, and says what to change.
 
----
+Eva is a data agent built with Google ADK. It works with climate sensors, multispectral cameras, yield data and the weather forecast, and it can also optimize the farm's energy use. It is part of EcoSense, Ecobloom's product, which is live in 12 countries and covers more than 60 crop varieties.
 
-### 🧰 Languages and Tools
+I lead the project and I still work on it.
 
-<img align="left" alt="Java" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg"/>
-<img align="left" alt="Git" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-<img align="left" alt="Linux" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
-<img align="left" alt="Python" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-plain.svg" />
-<img align="left" alt="C++" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-line.svg" />
-<img align="left" alt="GitHub" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" />
-<img align="left" alt="Bash" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
-<img align="left" alt="C" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
-<img align="left" alt="MATLAB" width="30px" style="padding-right:10px;" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" />
+- The first version queried the database through an MCP server. Eva now writes its own analysis code and runs it in a sandbox, a pattern known as [CodeAct](https://arxiv.org/abs/2402.01030). It can answer questions that no tool was written for.
+- I evaluate it with ADK eval. Rubric-based evaluation grades the answers, and trajectory evaluation checks the steps that led to them.
 
+[Watch the clip on LinkedIn](https://www.linkedin.com/posts/hamzaqadoumi_everyones-talking-about-ai-agents-agents-ugcPost-7469317812302348288-sjJT/)
 
-<br />
+<sub>Clip by Ecobloom.</sub>
 
-###
+<br clear="right">
 
-## 🔧 Skills and Expertise
+## Computer vision at Ecobloom
 
-- **Gen AI** Google ADK, MCP, Langfuse
-- **Computer Vision & Deep Learning:** PyTorch, TensorFlow, scikit-learn, OpenCV
-- **Embedded Systems:** STM32, PIC32, Raspberry, ROS, ESP,
-- **Software Tools:** Git, Linux, ROS, SQL, Django, FreeRTOS
-- **Languages:** English (Professional), French (Native), Arabic (Native), Swedish (Notions)
+One model has to find a lettuce seedling, a tray of herbs, and everything in between. I built the whole pipeline behind it, from the first annotated photo to the model running in production on CPU.
 
-## 📘 Education
+<img width="100%" src="pictures/plant_segmentation_on_farm_photos.webp" alt="A line sweeps over four photos of different crops and the plants turn green behind it.">
 
-**Master of Science in Engineering**  
-*Major in Image processsing and Robotics, Minor in Machine Learning*  
-**INSA Lyon, France** (2020 - 2025)
+<sub>Output of the model, on cropped and recolored photos.</sub>
 
-## 📂 Projects
+<img width="100%" src="pictures/segmentation_pipeline.svg" alt="Six steps: prepare the data, annotate with SAM and a person, train on GPU, optimize for CPU, deploy, monitor.">
 
-- **[Image Reconstruction using Deep Learning (PyTorch)](https://github.com/SamiFAHIM/image_recontruction_ML/tree/tdsi/2024_tdsi)**  
-  *Contributed to the **spirit** Singel Pixel Imaging open source library by developping an encoder-based model and training it end-to-end to improve static and dynamic image reconstruction. Implemented in PyTorch.*
-  
-- **[Autonomous Robot for French Robotics Contest (C++/ESP/FreeRTOS)](https://github.com/SamiFAHIM/Multi-tasking-and-RTOS-for-Robotics)**  
-  *An autonomous robot developed on ESP32 microcontroller, using Real Time Operating System. Those autonomous robots called small independent mobile actuator (or SIMA), they assist the main robot participating in the Eurobot Contest and have an important role during the matches. [Here](https://www.eurobot.org/) to know more about the competition.*
+- Annotation has a human in the loop: the tool suggests points, SAM draws a mask, and a person corrects it.
+- The trained model is exported to ONNX and runs on CPU.
+- I also built other computer vision models, among them a detector for very small insects using SAHI (slicing aided hyper inference), and an object detector based on Faster R-CNN.
 
-- **[Autonomous Robot for French Robotics Contest (C/C++/python/ROS)](https://github.com/SamiFAHIM/Robot-controlling-project)**  
-  *An autonomous robot developed using ROS, featuring advanced control systems and image recognition capabilities, among my main contributions was the implementation of the software controlling the robot.*
-- **[Autonomous Robot for French Robotics Contest : Behavioral Tree and Nav Stack (C/C++/python/ROS)](https://github.com/SamiFAHIM/robot-behavioral-tree-and-Nav-Stack/tree/main)**  
-  *The behavioral tree of the Clubelek's Robot, my main contribution was to develop a part of the behavioral tree and to configure the Navigation Stack of the robot .*
+## Now building: GymSpotter, a personal project
 
-- **[Control System for Single-Phase DC/AC Inverter (Matlab/ regulation/ Simulink)](https://github.com/SamiFAHIM/Uninterrupted-power-supply)**  
-  *A control system for ensuring stable power supply, designed with MATLAB and Simulink.*
-  
-- **[RF power amplifier (Electronics/Radio frequency Electronics)](https://github.com/SamiFAHIM/ADS_project_amplifier_design)**  
-  *Desgning and simulating a power amplifier using ADS-Keysight Technologies software.*
+Your gym's machines remember every set you do. What if you could ask them?
 
-- **[Boost converter (Power Electronics)](https://github.com/SamiFAHIM/Boost-converter-design)**  
-  *Desgning and simulating a boost converter using Ltspice.*
-  
-- **[Multi-Sensor Application Development (Embedded systems/ Microcontrollers/ C)](#)**  
-  *A comprehensive multi-sensor application using STM32 and PIC32 microcontrollers.*
-  
-- **[A game developed with JAVA](https://github.com/Iman974/Algo_Proj2A)**  
-  *A Java-based game where players destroy particles representing electrons, protons, and neutrons, blending entertainment with the science of particle interactions. The game aims to teach while providing engaging gameplay. .*
+I'm building it to solve a problem I have myself. At the gym, I rarely know what I did last time, or what to aim for in my next set to keep progressing. Other things are even harder to put a number on, like how well I performed an exercise.
 
-## 🏆 Leadership and Experience
+GymSpotter is for people who train, and for trainers who follow the progress of their trainees.
 
-- **Computer Vision & ML Intern, Ecobloom (Sweden)**  
-  Developed an image-based pipeline for early plant stress detection, achieving 90% accuracy five days before visual symptoms appeared.
-  
-- **President, Clubelek Association** (2022 - 2023)  
-  Managed an 80-member association, leading projects like the design and construction of a TESLA machine, and promoting science and engineering among youth.
+*In the making. To be continued...*
 
-- **Apprenticeship Engineer, RTE (French TSO)** (2022 - Present)  
-  Led a 2-year study on redesigning a training program for technicians, working extensively on the IEC 61850 protocol and handling a budget of around 1 million €.
+## Code you can read
 
-## 🌐 Contact
+| Project | What it does | Built with |
+|---|---|---|
+| **[Single-pixel image reconstruction](https://github.com/SamiFAHIM/image_recontruction_ML/tree/tdsi/2024_tdsi)** | An encoder-based model for the open source library **spirit**, trained end to end | PyTorch |
+| **[Robot control software](https://github.com/SamiFAHIM/Robot-controlling-project)** | Controls a contest robot with image recognition | C++, Python, ROS |
+| **[Behavior tree and navigation](https://github.com/SamiFAHIM/robot-behavioral-tree-and-Nav-Stack/tree/main)** | Decides what the robot does next and where it drives | C++, Python, ROS |
+| **[Small contest robots](https://github.com/SamiFAHIM/Multi-tasking-and-RTOS-for-Robotics)** | Run several tasks at once on an ESP32 | C++, FreeRTOS |
 
-- **Email:** [samifahim352@gmail.com](mailto:samifahim352@gmail.com)
-- **LinkedIn:** [linkedin.com/in/samifahim](https://www.linkedin.com/in/samifahim)
-- **Phone:** +33 7 51 93 99 13
+<details><summary>Student projects in electronics and Java</summary>
 
-Thank you for visiting my profile! Feel free to explore my repositories and reach out if you'd like to collaborate on exciting projects.
+- [Control of a single-phase DC/AC inverter](https://github.com/SamiFAHIM/Uninterrupted-power-supply), MATLAB and Simulink
+- [RF power amplifier](https://github.com/SamiFAHIM/ADS_project_amplifier_design), ADS
+- [Boost converter](https://github.com/SamiFAHIM/Boost-converter-design), LTspice
+- [A particle game](https://github.com/Iman974/Algo_Proj2A), Java
 
+</details>
+
+## Skills
+
+**AI agents** Google ADK, MCP, sandboxed code execution, agent evaluation, Langfuse<br>
+**Vision and machine learning** PyTorch, TensorFlow, scikit-learn, OpenCV, ONNX<br>
+**Software** Python, C, C++, SQL, Django, Git, Linux<br>
+**AI-assisted development** Claude Code (skills, hooks, subagents, MCP servers), OpenAI Codex, GitHub Copilot<br>
+**Embedded** STM32, PIC32, Raspberry Pi, ESP32, FreeRTOS, ROS
+
+## Background
+
+**INSA Lyon**, Master of Science in Engineering (Diplôme d'ingénieur), image processing and machine learning (2020 to 2025)<br>
+**RTE**, apprentice engineer: a 2-year study to redesign technician training, handling a budget of about €1 million<br>
+**Clubelek**, president of an association of 80 members (2022 to 2023)
+
+French and Arabic (native), English (professional), Swedish (basics)

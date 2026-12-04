@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 440" role="img" aria-label="Six steps: prepare the data, annotate with SAM and a person, train on GPU, optimize for CPU, deploy, monitor.">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helvetica,Arial,sans-serif}
+.title{font-size:24px;font-weight:600;fill:#f2fbf6}.line{font-size:18px;fill:#b9d3c5}.number{font-size:17px;font-weight:600;fill:#6fe0a4}
+.card{fill:#173126;stroke:#2f5a47;stroke-width:1.5}.icon{fill:none;stroke:#8fd9b3;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.hot{fill:#6fe0a4;stroke:#6fe0a4}
+.arrow{fill:none;stroke:#6fe0a4;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.lit{fill:none;stroke:#6fe0a4;stroke-width:3;opacity:0;animation:light 12s infinite}
+@keyframes light{0%{opacity:0}3%{opacity:1}15%{opacity:1}20%{opacity:0}100%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.lit{animation:none}}
+</style>
+<rect width="1060" height="440" rx="20" fill="#0f1f18"/>
+<rect class="card" x="30" y="30" width="310" height="170" rx="14"/><rect class="lit" style="animation-delay:0s" x="30" y="30" width="310" height="170" rx="14"/>
+<text class="number" x="50" y="70">1</text><g class="icon" transform="translate(272,48)"><rect x="4" y="12" width="34" height="28" rx="3"/><path d="M12 12V6h34v28h-8"/><path d="M8 36l9-11 7 7 5-5 7 9"/></g>
+<text class="title" x="50" y="122">Prepare the data</text>
+<text class="line" x="50" y="152">Photos from many farms,</text>
+<text class="line" x="50" y="177">crops and growth stages</text>
+<rect class="card" x="375" y="30" width="310" height="170" rx="14"/><rect class="lit" style="animation-delay:2s" x="375" y="30" width="310" height="170" rx="14"/>
+<text class="number" x="395" y="70">2</text><g class="icon" transform="translate(617,48)"><path d="M6 38C6 18 20 8 42 6c0 22-10 34-30 34-3 0-6-1-6-2z"/><path d="M8 40L30 18"/><circle cx="20" cy="22" r="3.4" class="hot"/><circle cx="31" cy="26" r="3.4" class="hot"/><circle cx="22" cy="34" r="3.4" class="hot"/></g>
+<text class="title" x="395" y="122">Annotate with SAM</text>
+<text class="line" x="395" y="152">A person guides SAM with points</text>
+<text class="line" x="395" y="177">and corrects each mask</text>
+<rect class="card" x="720" y="30" width="310" height="170" rx="14"/><rect class="lit" style="animation-delay:4s" x="720" y="30" width="310" height="170" rx="14"/>
+<text class="number" x="740" y="70">3</text><g class="icon" transform="translate(962,48)"><rect x="10" y="10" width="28" height="28" rx="3"/><rect x="18" y="18" width="12" height="12" class="hot"/><path d="M16 10V4M24 10V4M32 10V4M16 44v-6M24 44v-6M32 44v-6M10 16H4M10 24H4M10 32H4M44 16h-6M44 24h-6M44 32h-6"/></g>
+<text class="title" x="740" y="122">Train on GPU</text>
+<text class="line" x="740" y="152">One segmentation model</text>
+<text class="line" x="740" y="177">for different types of plants</text>
+<rect class="card" x="720" y="240" width="310" height="170" rx="14"/><rect class="lit" style="animation-delay:6s" x="720" y="240" width="310" height="170" rx="14"/>
+<text class="number" x="740" y="280">4</text><g class="icon" transform="translate(962,258)"><rect x="2" y="8" width="20" height="32" rx="2"/><rect x="36" y="18" width="10" height="12" rx="2" class="hot"/><path d="M25 24h8M30 20l4 4-4 4"/></g>
+<text class="title" x="740" y="332">Optimize for CPU</text>
+<text class="line" x="740" y="362">Export to ONNX, then run</text>
+<text class="line" x="740" y="387">in ONNX Runtime</text>
+<rect class="card" x="375" y="240" width="310" height="170" rx="14"/><rect class="lit" style="animation-delay:8s" x="375" y="240" width="310" height="170" rx="14"/>
+<text class="number" x="395" y="280">5</text><g class="icon" transform="translate(617,258)"><path d="M24 32V6M15 15l9-9 9 9"/><path d="M6 28v12h36V28"/></g>
+<text class="title" x="395" y="332">Deploy</text>
+<text class="line" x="395" y="362">Continuous deployment</text>
+<text class="line" x="395" y="387">of each new model</text>
+<rect class="card" x="30" y="240" width="310" height="170" rx="14"/><rect class="lit" style="animation-delay:10s" x="30" y="240" width="310" height="170" rx="14"/>
+<text class="number" x="50" y="280">6</text><g class="icon" transform="translate(272,258)"><path d="M4 6v36h40"/><path d="M9 30l8-8 7 6 8-14 8 7"/><circle cx="32" cy="14" r="3.4" class="hot"/></g>
+<text class="title" x="50" y="332">Monitor</text>
+<text class="line" x="50" y="362">Follow the model</text>
+<text class="line" x="50" y="387">in production</text>
+<path class="arrow" d="M344 115h24M361 108l7 7-7 7"/><path class="arrow" d="M689 115h24M706 108l7 7-7 7"/><path class="arrow" d="M875 204v28M868 225l7 7 7-7"/><path class="arrow" d="M716 325h-24M699 318l-7 7 7 7"/><path class="arrow" d="M371 325h-24M354 318l-7 7 7 7"/></svg>
