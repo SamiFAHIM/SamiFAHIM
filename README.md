@@ -4,7 +4,7 @@
 
 I'm an AI & Computer Vision Engineer at [Ecobloom](https://www.ecobloom.se/about-us) in Sweden. I build AI agents for greenhouse growers, and I lead the work on Eva, the company's AI agronomist. Before that I built robots for the [Eurobot](https://www.eurobot.org/) contest and studied engineering at INSA Lyon.
 
-[CV](https://drive.google.com/file/d/172DzYXdLTB2Igoz-plZpV3Y5EyudRwoe/view?usp=drive_link) · [LinkedIn](https://www.linkedin.com/in/samifahim) · [Email](mailto:samifahim352@gmail.com) · +33 7 51 93 99 13
+[CV](https://github.com/SamiFAHIM/SamiFAHIM/blob/main/cv/sami_fahim_cv.pdf) · [LinkedIn](https://www.linkedin.com/in/samifahim) · [Email](mailto:samifahim352@gmail.com) · +33 7 51 93 99 13
 
 ## Eva, an AI agronomist for greenhouse growers
 
