@@ -17,8 +17,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Noto Sans",Helveti
 <rect class="card" x="375" y="30" width="310" height="170" rx="14"/><rect class="lit" style="animation-delay:2s" x="375" y="30" width="310" height="170" rx="14"/>
 <text class="number" x="395" y="70">2</text><g class="icon" transform="translate(617,48)"><path d="M6 38C6 18 20 8 42 6c0 22-10 34-30 34-3 0-6-1-6-2z"/><path d="M8 40L30 18"/><circle cx="20" cy="22" r="3.4" class="hot"/><circle cx="31" cy="26" r="3.4" class="hot"/><circle cx="22" cy="34" r="3.4" class="hot"/></g>
 <text class="title" x="395" y="122">Annotate with SAM</text>
-<text class="line" x="395" y="152">A person guides SAM with points</text>
-<text class="line" x="395" y="177">and corrects each mask</text>
+<text class="line" x="395" y="152">SAM masks suggested points,</text>
+<text class="line" x="395" y="177">and a person corrects them</text>
 <rect class="card" x="720" y="30" width="310" height="170" rx="14"/><rect class="lit" style="animation-delay:4s" x="720" y="30" width="310" height="170" rx="14"/>
 <text class="number" x="740" y="70">3</text><g class="icon" transform="translate(962,48)"><rect x="10" y="10" width="28" height="28" rx="3"/><rect x="18" y="18" width="12" height="12" class="hot"/><path d="M16 10V4M24 10V4M32 10V4M16 44v-6M24 44v-6M32 44v-6M10 16H4M10 24H4M10 32H4M44 16h-6M44 24h-6M44 32h-6"/></g>
 <text class="title" x="740" y="122">Train on GPU</text>

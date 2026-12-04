@@ -8,11 +8,11 @@ I'm an AI & Computer Vision Engineer at [Ecobloom](https://www.ecobloom.se/about
 
 ## Eva, an AI agronomist for greenhouse growers
 
-<a href="https://www.linkedin.com/posts/hamzaqadoumi_everyones-talking-about-ai-agents-agents-ugcPost-7469317812302348288-sjJT/"><img align="right" width="270" src="pictures/eva_answers_a_grower.gif" alt="A grower asks Eva why plant health is dropping in Bay 6. Eva finds heat stress and gives two actions."></a>
-
 A grower asks why plant health is dropping in one bay. Eva reads the data of that farm, finds heat stress every afternoon, and says what to change.
 
-Eva is a data agent built with Google ADK. It works with climate sensors, multispectral cameras, yield data and the weather forecast, and it can also optimize the farm's energy use. It is part of EcoSense, Ecobloom's product, which is live in 12 countries and covers more than 60 crop varieties.
+<p align="center"><a href="https://www.linkedin.com/posts/hamzaqadoumi_everyones-talking-about-ai-agents-agents-ugcPost-7469317812302348288-sjJT/"><img width="270" src="pictures/eva_answers_a_grower.gif" alt="A grower asks Eva why plant health is dropping in Bay 6. Eva finds heat stress and gives two actions."></a></p>
+
+Eva is a data agent built with Google ADK. It works with climate sensors, multispectral cameras, yield data and the weather forecast, and it can also optimize the farm's energy use. It is part of EcoSense, Ecobloom's product, which is live in 14 countries and covers more than 60 crop varieties.
 
 I lead the project and I still work on it.
 
@@ -22,8 +22,6 @@ I lead the project and I still work on it.
 [Watch the clip on LinkedIn](https://www.linkedin.com/posts/hamzaqadoumi_everyones-talking-about-ai-agents-agents-ugcPost-7469317812302348288-sjJT/)
 
 <sub>Clip by Ecobloom.</sub>
-
-<br clear="right">
 
 ## Computer vision at Ecobloom
 
@@ -53,7 +51,7 @@ GymSpotter is for people who train, and for trainers who follow the progress of 
 
 | Project | What it does | Built with |
 |---|---|---|
-| **[Single-pixel image reconstruction](https://github.com/SamiFAHIM/image_recontruction_ML/tree/tdsi/2024_tdsi)** | An encoder-based model for the open source library **spirit**, trained end to end | PyTorch |
+| **[Single-pixel image reconstruction](https://github.com/SamiFAHIM/image_recontruction_ML/tree/tdsi/2024_tdsi)** | An encoder-based model for the open source library **SPyRiT**, trained end to end | PyTorch |
 | **[Robot control software](https://github.com/SamiFAHIM/Robot-controlling-project)** | Controls a contest robot with image recognition | C++, Python, ROS |
 | **[Behavior tree and navigation](https://github.com/SamiFAHIM/robot-behavioral-tree-and-Nav-Stack/tree/main)** | Decides what the robot does next and where it drives | C++, Python, ROS |
 | **[Small contest robots](https://github.com/SamiFAHIM/Multi-tasking-and-RTOS-for-Robotics)** | Run several tasks at once on an ESP32 | C++, FreeRTOS |
